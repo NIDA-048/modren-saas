@@ -7,14 +7,18 @@ export const navigationItems: NavigationItem[] = [
   },
   {
     label: "Journal",
-    href: "#",
+    href: "/journal",
   },
   {
     label: "About",
-    href: "#",
+    href: "/about",
   },
   {
     label: "Careers",
-    href: "#",
+    href: "/careers",
+  },
+  {
+    label: "Get started",
+    href: "/careers",
   },
 ];
